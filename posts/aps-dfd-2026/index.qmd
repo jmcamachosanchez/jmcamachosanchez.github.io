@@ -1,0 +1,30 @@
+---
+title: "Pre-stall bistability in an asymmetric airfoil at APS DFD 2026"
+description: "Our presentation at the 2026 APS Division of Fluid Dynamics meeting in Orlando explored intermittent pre-stall flow states in a NACA 63₃-418 airfoil."
+date: "2026-12-15"
+categories: [conferences, experimental aerodynamics, airfoils, flow bistability]
+image: aps-dfd-orlando.jpg
+toc: false
+---
+
+In November, I attended the 2026 American Physical Society Division of Fluid Dynamics Annual Meeting in Orlando, Florida. On 24 November, I presented our work, **“Experimental investigation of pre-stall bistability in an asymmetric airfoil”**, with Anna Krasyl'nikova, Romain Monchaux and Luc Pastur. It was an opportunity to discuss an unusual feature of airfoil aerodynamics with the fluid dynamics community: a flow that can switch between two states *before* the airfoil stalls.
+
+![At the APS Division of Fluid Dynamics Annual Meeting in Orlando.](aps-dfd-orlando.jpg){fig-alt="José Manuel Camacho Sánchez standing beside the 2026 APS Division of Fluid Dynamics meeting signage in Orlando."}
+
+## The question behind the experiment
+
+Earlier studies found bistable stall dynamics in symmetric airfoils at moderate Reynolds numbers. We wanted to know whether a thick asymmetric airfoil could exhibit similar behaviour, and whether that behaviour was connected to the later stall transition. To investigate this, we tested a NACA 63₃-418 airfoil in a closed-return wind tunnel at Reynolds numbers of $5\times10^{4}$, $7.8\times10^{4}$ and $1\times10^{5}$.
+
+We combined high-resolution lift, drag and surface-pressure measurements with finely spaced changes in angle of attack. Records lasting from minutes to hours allowed us to examine intermittent switching that a short measurement could miss.
+
+![Opening slide of the presentation, showing the title, authors and meeting details.](presentation-title.png){fig-alt="Title slide for Experimental investigation of pre-stall bistability in an asymmetric airfoil, APS DFD 2026, Orlando."}
+
+## Two transitions, at different angles
+
+Our preliminary measurements reveal two distinct changes as the angle of attack increases. The first takes place before stall. In a narrow range of conditions, the lift switches intermittently between two levels and then increases abruptly. The second change occurs at a larger angle, when the airfoil stalls and lift falls markedly.
+
+The region where we observe pre-stall bistability depends on Reynolds number. Distinguishing it from the subsequent stall transition is important for understanding the flow mechanisms behind both events.
+
+![Experimental lift curves, time records and illustrative flow states for the asymmetric airfoil.](pre-stall-bistability.png){fig-alt="Supporting research figure showing lift coefficient versus angle of attack at three Reynolds numbers, intermittent lift switching before stall, and illustrative flow fields."}
+
+The results presented in Orlando are preliminary. The next step is to identify the flow structures responsible for the switching and explain why the bistable region moves as Reynolds number changes.

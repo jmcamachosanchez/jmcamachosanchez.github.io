@@ -121,6 +121,7 @@ Accepted conference contributions, including oral presentations, posters, and ab
       <option value="Online conference">Online</option>
       <option value="Spain">Spain</option>
       <option value="United Kingdom">United Kingdom</option>
+      <option value="United States">United States</option>
     </select>
   </label>
   <label class="conference-filter-field" for="conference-filter-year">
@@ -151,12 +152,22 @@ Accepted conference contributions, including oral presentations, posters, and ab
     </select>
   </label>
   <div class="conference-filter-actions">
-<p id="conference-filter-status" class="conference-filter-status" aria-live="polite">15 contributions</p>
+<p id="conference-filter-status" class="conference-filter-status" aria-live="polite">16 contributions</p>
 <button id="conference-filter-reset" class="conference-filter-reset" type="button" aria-label="Reset conference filters" title="Reset filters"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i></button>
   </div>
 </div>
 
 ::: {.conference-list}
+
+::: {.conference-card .conference-card-oral}
+<div class="conference-country" role="img" aria-label="United States" title="United States">🇺🇸</div>
+<div class="conference-card-meta"><span class="conference-year">2026</span><span class="conference-format">{{< fa person-chalkboard >}} Oral presentation</span><span class="conference-presenter conference-presenter-self">{{< fa user >}} Presented by José Manuel</span></div>
+
+### Experimental investigation of pre-stall bistability in an asymmetric airfoil
+
+<p class="conference-authors"><strong>Camacho-Sánchez, J.M.</strong>; Krasyl'nikova, A.; Monchaux, R.; Pastur, L.</p>
+<p class="conference-event"><em>APS Division of Fluid Dynamics Annual Meeting 2026</em><br><span>Orlando, United States · 24 November 2026</span></p>
+:::
 
 ::: {.conference-card .conference-card-oral}
 <div class="conference-country" role="img" aria-label="Spain" title="Spain">🇪🇸</div>

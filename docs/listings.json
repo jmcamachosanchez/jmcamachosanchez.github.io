@@ -3,12 +3,14 @@
     "listing": "/index.html",
     "items": [
       "/posts/ecara-award-2026/index.html",
+      "/posts/aps-dfd-2026/index.html",
       "/posts/research-notes/index.html"
     ]
   },
   {
     "listing": "/posts.html",
     "items": [
+      "/posts/aps-dfd-2026/index.html",
       "/posts/ecara-award-2026/index.html",
       "/posts/research-notes/index.html"
     ]

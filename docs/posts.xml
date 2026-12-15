@@ -12,6 +12,57 @@
 <generator>quarto-1.9.38</generator>
 <lastBuildDate>Mon, 14 Dec 2026 23:00:00 GMT</lastBuildDate>
 <item>
+  <title>Pre-stall bistability in an asymmetric airfoil at APS DFD 2026</title>
+  <dc:creator>José Manuel Camacho Sánchez</dc:creator>
+  <link>https://jmcamachosanchez.github.io/posts/aps-dfd-2026/</link>
+  <description><![CDATA[
+
+
+
+
+<p>In November, I attended the 2026 American Physical Society Division of Fluid Dynamics Annual Meeting in Orlando, Florida. On 24 November, I presented our work, <strong>“Experimental investigation of pre-stall bistability in an asymmetric airfoil”</strong>, with Anna Krasyl’nikova, Romain Monchaux and Luc Pastur. It was an opportunity to discuss an unusual feature of airfoil aerodynamics with the fluid dynamics community: a flow that can switch between two states <em>before</em> the airfoil stalls.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jmcamachosanchez.github.io/posts/aps-dfd-2026/aps-dfd-orlando.jpg" class="img-fluid figure-img" alt="José Manuel Camacho Sánchez standing beside the 2026 APS Division of Fluid Dynamics meeting signage in Orlando."></p>
+<figcaption>At the APS Division of Fluid Dynamics Annual Meeting in Orlando.</figcaption>
+</figure>
+</div>
+<section id="the-question-behind-the-experiment" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-behind-the-experiment">The question behind the experiment</h2>
+<p>Earlier studies found bistable stall dynamics in symmetric airfoils at moderate Reynolds numbers. We wanted to know whether a thick asymmetric airfoil could exhibit similar behaviour, and whether that behaviour was connected to the later stall transition. To investigate this, we tested a NACA 63₃-418 airfoil in a closed-return wind tunnel at Reynolds numbers of <img src="https://latex.codecogs.com/png.latex?5%5Ctimes10%5E%7B4%7D">, <img src="https://latex.codecogs.com/png.latex?7.8%5Ctimes10%5E%7B4%7D"> and <img src="https://latex.codecogs.com/png.latex?1%5Ctimes10%5E%7B5%7D">.</p>
+<p>We combined high-resolution lift, drag and surface-pressure measurements with finely spaced changes in angle of attack. Records lasting from minutes to hours allowed us to examine intermittent switching that a short measurement could miss.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jmcamachosanchez.github.io/posts/aps-dfd-2026/presentation-title.png" class="img-fluid figure-img" alt="Title slide for Experimental investigation of pre-stall bistability in an asymmetric airfoil, APS DFD 2026, Orlando."></p>
+<figcaption>Opening slide of the presentation, showing the title, authors and meeting details.</figcaption>
+</figure>
+</div>
+</section>
+<section id="two-transitions-at-different-angles" class="level2">
+<h2 class="anchored" data-anchor-id="two-transitions-at-different-angles">Two transitions, at different angles</h2>
+<p>Our preliminary measurements reveal two distinct changes as the angle of attack increases. The first takes place before stall. In a narrow range of conditions, the lift switches intermittently between two levels and then increases abruptly. The second change occurs at a larger angle, when the airfoil stalls and lift falls markedly.</p>
+<p>The region where we observe pre-stall bistability depends on Reynolds number. Distinguishing it from the subsequent stall transition is important for understanding the flow mechanisms behind both events.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jmcamachosanchez.github.io/posts/aps-dfd-2026/pre-stall-bistability.png" class="img-fluid figure-img" alt="Supporting research figure showing lift coefficient versus angle of attack at three Reynolds numbers, intermittent lift switching before stall, and illustrative flow fields."></p>
+<figcaption>Experimental lift curves, time records and illustrative flow states for the asymmetric airfoil.</figcaption>
+</figure>
+</div>
+<p>The results presented in Orlando are preliminary. The next step is to identify the flow structures responsible for the switching and explain why the bistable region moves as Reynolds number changes.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>conferences</category>
+  <category>experimental aerodynamics</category>
+  <category>airfoils</category>
+  <category>flow bistability</category>
+  <guid>https://jmcamachosanchez.github.io/posts/aps-dfd-2026/</guid>
+  <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://jmcamachosanchez.github.io/posts/aps-dfd-2026/aps-dfd-orlando.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
   <title>2026 ECARA Award for My PhD Research in Vehicle Aerodynamics</title>
   <dc:creator>José Manuel Camacho Sánchez</dc:creator>
   <link>https://jmcamachosanchez.github.io/posts/ecara-award-2026/</link>
@@ -27,7 +78,12 @@
 <figcaption>At the award presentation during the 31st ECARA Main Meeting.</figcaption>
 </figure>
 </div>
-<p>I received the award and presented our research at the 31st ECARA Main Meeting, hosted by <a href="https://www.linkedin.com/company/stellantis/">Stellantis</a> in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics.</p>
+<p>I received the award and presented our research at the 31st ECARA Main Meeting, hosted by Stellantis in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics.</p>
+<section id="about-ecara" class="level2">
+<h2 class="anchored" data-anchor-id="about-ecara">About ECARA</h2>
+<p>The <a href="https://www.ecara.org/">European Car Aerodynamics Research Association (ECARA)</a> is a forum for technology progress in ground vehicle aerodynamics and aeroacoustics. It brings together specialists from the automotive industry and research institutions to exchange ideas, experimental techniques and solutions. Their work spans vehicle aerodynamics, aeroacoustics, wind tunnel technology and the measurement methods needed to reproduce road conditions.</p>
+<p>ECARA lists members from AUDI AG (Germany), Chalmers University (Sweden), ENGYS (North America), FKFS (Germany), Ford (USA), Ford-Werke GmbH (Germany), German-Dutch Wind Tunnels (the Netherlands), Honda (Japan), Hyundai Motor Europe Technical Center GmbH (Germany), Jacobs (USA), Jaguar Land Rover (UK), MAN Nutzfahrzeuge AG (Germany), MIRA Ltd (UK), Pininfarina SpA (Italy), Dr.&nbsp;Ing. h.c. F. Porsche AG (Germany), RUAG AG (Switzerland), Sauber Motorsport AG (Switzerland), Stellantis (Germany, Italy and North America), Tongji University (China), Toyota Racing (Germany), Volkswagen AG (Germany) and Volvo Car Corporation (Sweden).</p>
+</section>
 <section id="from-the-wind-tunnel-to-the-track" class="level2">
 <h2 class="anchored" data-anchor-id="from-the-wind-tunnel-to-the-track">From the wind tunnel to the track</h2>
 <p>My doctoral research explored ways to reduce aerodynamic drag on heavy vehicles. We used controlled wind tunnel experiments to study how drag reduction devices affect the flow behind bluff bodies, and took the research onto the track with tests at full vehicle scale. Bringing those two approaches together helped connect fundamental experiments with the conditions that matter in industry.</p>
@@ -54,8 +110,8 @@
 </section>
 <section id="acknowledgements" class="level2">
 <h2 class="anchored" data-anchor-id="acknowledgements">Acknowledgements</h2>
-<p>Thank you to <a href="https://www.linkedin.com/in/felix-wittmeier/">Felix Wittmeier</a>, ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.</p>
-<p>I’m particularly grateful to my PhD supervisors, <a href="https://www.linkedin.com/in/jos%C3%A9-ignacio-jim%C3%A9nez-gonz%C3%A1lez-4560294a/">José Ignacio Jiménez González</a> at the Universidad de Jaén and <a href="https://www.linkedin.com/in/manuel-lorite-d%C3%ADez-62a855329/">Manuel Lorite Díez</a> at the Universidad de Granada, and to all the colleagues who contributed to the work.</p>
+<p>Thank you to Felix Wittmeier, ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.</p>
+<p>I’m particularly grateful to my PhD supervisors, José Ignacio Jiménez González at the Universidad de Jaén and Manuel Lorite Díez at the Universidad de Granada, and to all the colleagues who contributed to the work.</p>
 <p><a href="https://www.jaenhoy.es/jaen/jose-manuel-camacho-premio-internacional-aerodinamica-universidad-jaen-ecara-award-italia_0_2008598535.html">Read the coverage in Jaén Hoy</a>.</p>
 
 
