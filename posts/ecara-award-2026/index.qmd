@@ -11,7 +11,13 @@ I'm delighted to share that I received the **2026 ECARA Award** from the Europea
 
 ![At the award presentation during the 31st ECARA Main Meeting.](award-ceremony.jpg){width="70%" fig-alt="José Manuel Camacho Sánchez holding the ECARA Award certificate alongside two colleagues."}
 
-I received the award and presented our research at the 31st ECARA Main Meeting, hosted by [Stellantis](https://www.linkedin.com/company/stellantis/) in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics.
+I received the award and presented our research at the 31st ECARA Main Meeting, hosted by Stellantis in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics.
+
+## About ECARA
+
+The [European Car Aerodynamics Research Association (ECARA)](https://www.ecara.org/) is a forum for technology progress in ground vehicle aerodynamics and aeroacoustics. It brings together specialists from the automotive industry and research institutions to exchange ideas, experimental techniques and solutions. Their work spans vehicle aerodynamics, aeroacoustics, wind tunnel technology and the measurement methods needed to reproduce road conditions.
+
+ECARA lists members from AUDI AG (Germany), Chalmers University (Sweden), ENGYS (North America), FKFS (Germany), Ford (USA), Ford-Werke GmbH (Germany), German-Dutch Wind Tunnels (the Netherlands), Honda (Japan), Hyundai Motor Europe Technical Center GmbH (Germany), Jacobs (USA), Jaguar Land Rover (UK), MAN Nutzfahrzeuge AG (Germany), MIRA Ltd (UK), Pininfarina SpA (Italy), Dr. Ing. h.c. F. Porsche AG (Germany), RUAG AG (Switzerland), Sauber Motorsport AG (Switzerland), Stellantis (Germany, Italy and North America), Tongji University (China), Toyota Racing (Germany), Volkswagen AG (Germany) and Volvo Car Corporation (Sweden).
 
 ## From the wind tunnel to the track
 
@@ -27,8 +33,8 @@ My doctoral research explored ways to reduce aerodynamic drag on heavy vehicles.
 
 ## Acknowledgements
 
-Thank you to [Felix Wittmeier](https://www.linkedin.com/in/felix-wittmeier/), ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.
+Thank you to Felix Wittmeier, ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.
 
-I'm particularly grateful to my PhD supervisors, [José Ignacio Jiménez González](https://www.linkedin.com/in/jos%C3%A9-ignacio-jim%C3%A9nez-gonz%C3%A1lez-4560294a/) at the Universidad de Jaén and [Manuel Lorite Díez](https://www.linkedin.com/in/manuel-lorite-d%C3%ADez-62a855329/) at the Universidad de Granada, and to all the colleagues who contributed to the work.
+I'm particularly grateful to my PhD supervisors, José Ignacio Jiménez González at the Universidad de Jaén and Manuel Lorite Díez at the Universidad de Granada, and to all the colleagues who contributed to the work.
 
 [Read the coverage in Jaén Hoy](https://www.jaenhoy.es/jaen/jose-manuel-camacho-premio-internacional-aerodinamica-universidad-jaen-ecara-award-italia_0_2008598535.html).
