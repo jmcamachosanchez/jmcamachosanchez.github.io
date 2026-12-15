@@ -116,7 +116,7 @@
     "href": "index.html#recent-posts-section",
     "title": "José Manuel Camacho Sánchez, PhD",
     "section": "Recent Posts",
-    "text": "Recent Posts\n\n\n\n\n\nOpening a Research Notes Section\n\n\n\nresearch notes\n\naerodynamics\n\npaper commentary\n\n\n\nA short note on how I plan to use this space for paper commentary, aerodynamics ideas, and thoughts in progress.\n\n\n\n\n\nJul 21, 2026\n\n\n\n\n\nNo matching items\n\n\nAll posts »"
+    "text": "Recent Posts\n\n\n\n\n\n2026 ECARA Award for My PhD Research in Vehicle Aerodynamics\n\n\n\nawards\n\nvehicle aerodynamics\n\ndrag reduction\n\n\n\nMy doctoral research on drag reduction for heavy vehicles received the 2026 ECARA Award at the association’s main meeting in Orbassano, Italy.\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\nOpening a Research Notes Section\n\n\n\nresearch notes\n\naerodynamics\n\npaper commentary\n\n\n\nA short note on how I plan to use this space for paper commentary, aerodynamics ideas, and thoughts in progress.\n\n\n\n\n\nJul 21, 2026\n\n\n\n\n\nNo matching items\n\n\nAll posts »"
   },
   {
     "objectID": "about.html",
@@ -193,7 +193,7 @@
     "href": "posts.html",
     "title": "Posts",
     "section": "",
-    "text": "This section is for informal but careful writing: comments on scientific papers, short reflections on experimental methods, thoughts about bluff-body and vehicle aerodynamics, and research ideas that are still developing.\n\nWorking categories: paper commentary research notes experimental methods wind-tunnel testing PIV drag reduction bluff-body aerodynamics heavy-vehicle aerodynamics flow control\n\n\n\n\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\nOpening a Research Notes Section\n\n\n\nresearch notes\n\naerodynamics\n\npaper commentary\n\n\n\nA short note on how I plan to use this space for paper commentary, aerodynamics ideas, and thoughts in progress.\n\n\n\n\n\nJul 21, 2026\n\n\n\n\n\nNo matching items"
+    "text": "This section is for informal but careful writing: comments on scientific papers, short reflections on experimental methods, thoughts about bluff-body and vehicle aerodynamics, and research ideas that are still developing.\n\nWorking categories: paper commentary research notes experimental methods wind-tunnel testing PIV drag reduction bluff-body aerodynamics heavy-vehicle aerodynamics flow control\n\n\n\n\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n2026 ECARA Award for My PhD Research in Vehicle Aerodynamics\n\n\n\nawards\n\nvehicle aerodynamics\n\ndrag reduction\n\n\n\nMy doctoral research on drag reduction for heavy vehicles received the 2026 ECARA Award at the association’s main meeting in Orbassano, Italy.\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\nOpening a Research Notes Section\n\n\n\nresearch notes\n\naerodynamics\n\npaper commentary\n\n\n\nA short note on how I plan to use this space for paper commentary, aerodynamics ideas, and thoughts in progress.\n\n\n\n\n\nJul 21, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "contact.html",
@@ -201,5 +201,26 @@
     "title": "Contact",
     "section": "",
     "text": "For research enquiries, collaborations, or questions about experimental aerodynamics, please use the links below.\n\n   Universidad de Jaén jmcamach@ujaen.es  \n   ENSTA Paris jose-manuel.camacho@ensta.fr  \n   GitHub jmcamachosanchez  \n   LinkedIn José Manuel Camacho Sánchez  \n   ORCID 0000-0002-9453-2045  \n   ResearchGate José Manuel Camacho Sánchez"
+  },
+  {
+    "objectID": "posts/ecara-award-2026/index.html",
+    "href": "posts/ecara-award-2026/index.html",
+    "title": "2026 ECARA Award for My PhD Research in Vehicle Aerodynamics",
+    "section": "",
+    "text": "I’m delighted to share that I received the 2026 ECARA Award from the European Car Aerodynamics Research Association for my PhD thesis, Experimental Investigation of Drag-Reducing Devices for Bluff Bodies: From Wind Tunnel to On-Track Testing. I’m especially proud to be the first Spanish recipient of the award.\nI received the award and presented our research at the 31st ECARA Main Meeting, hosted by Stellantis in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics."
+  },
+  {
+    "objectID": "posts/ecara-award-2026/index.html#from-the-wind-tunnel-to-the-track",
+    "href": "posts/ecara-award-2026/index.html#from-the-wind-tunnel-to-the-track",
+    "title": "2026 ECARA Award for My PhD Research in Vehicle Aerodynamics",
+    "section": "From the wind tunnel to the track",
+    "text": "From the wind tunnel to the track\nMy doctoral research explored ways to reduce aerodynamic drag on heavy vehicles. We used controlled wind tunnel experiments to study how drag reduction devices affect the flow behind bluff bodies, and took the research onto the track with tests at full vehicle scale. Bringing those two approaches together helped connect fundamental experiments with the conditions that matter in industry.\n\n\n\n\n\n\nThe ECARA Award certificate and meeting badge.\n\n\n\n\n\n\n\nA view inside a wind tunnel."
+  },
+  {
+    "objectID": "posts/ecara-award-2026/index.html#acknowledgements",
+    "href": "posts/ecara-award-2026/index.html#acknowledgements",
+    "title": "2026 ECARA Award for My PhD Research in Vehicle Aerodynamics",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\nThank you to Felix Wittmeier, ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.\nI’m particularly grateful to my PhD supervisors, José Ignacio Jiménez González at the Universidad de Jaén and Manuel Lorite Díez at the Universidad de Granada, and to all the colleagues who contributed to the work.\nRead the coverage in Jaén Hoy."
   }
 ]

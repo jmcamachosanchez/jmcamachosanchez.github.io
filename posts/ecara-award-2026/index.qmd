@@ -1,0 +1,34 @@
+---
+title: "2026 ECARA Award for My PhD Research in Vehicle Aerodynamics"
+description: "My doctoral research on drag reduction for heavy vehicles received the 2026 ECARA Award at the association's main meeting in Orbassano, Italy."
+date: "2026-12-15"
+categories: [awards, vehicle aerodynamics, drag reduction]
+image: award-ceremony.jpg
+toc: false
+---
+
+I'm delighted to share that I received the **2026 ECARA Award** from the European Car Aerodynamics Research Association for my PhD thesis, *Experimental Investigation of Drag-Reducing Devices for Bluff Bodies: From Wind Tunnel to On-Track Testing*. I'm especially proud to be the first Spanish recipient of the award.
+
+![At the award presentation during the 31st ECARA Main Meeting.](award-ceremony.jpg){width="70%" fig-alt="José Manuel Camacho Sánchez holding the ECARA Award certificate alongside two colleagues."}
+
+I received the award and presented our research at the 31st ECARA Main Meeting, hosted by [Stellantis](https://www.linkedin.com/company/stellantis/) in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics.
+
+## From the wind tunnel to the track
+
+My doctoral research explored ways to reduce aerodynamic drag on heavy vehicles. We used controlled wind tunnel experiments to study how drag reduction devices affect the flow behind bluff bodies, and took the research onto the track with tests at full vehicle scale. Bringing those two approaches together helped connect fundamental experiments with the conditions that matter in industry.
+
+::: {layout-ncol=2}
+
+![The ECARA Award certificate and meeting badge.](award-certificate.jpg){fig-alt="The November 2026 ECARA Award certificate next to the Stellantis meeting badge."}
+
+![A view inside a wind tunnel.](wind-tunnel.jpg){fig-alt="Wind tunnel fan with a green hub and yellow blades viewed from inside the duct."}
+
+:::
+
+## Acknowledgements
+
+Thank you to [Felix Wittmeier](https://www.linkedin.com/in/felix-wittmeier/), ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.
+
+I'm particularly grateful to my PhD supervisors, [José Ignacio Jiménez González](https://www.linkedin.com/in/jos%C3%A9-ignacio-jim%C3%A9nez-gonz%C3%A1lez-4560294a/) at the Universidad de Jaén and [Manuel Lorite Díez](https://www.linkedin.com/in/manuel-lorite-d%C3%ADez-62a855329/) at the Universidad de Granada, and to all the colleagues who contributed to the work.
+
+[Read the coverage in Jaén Hoy](https://www.jaenhoy.es/jaen/jose-manuel-camacho-premio-internacional-aerodinamica-universidad-jaen-ecara-award-italia_0_2008598535.html).

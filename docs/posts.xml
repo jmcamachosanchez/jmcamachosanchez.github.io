@@ -10,7 +10,65 @@
 <atom:link href="https://jmcamachosanchez.github.io/posts.xml" rel="self" type="application/rss+xml"/>
 <description>Experimental aerodynamics of bluff bodies and heavy vehicles</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Tue, 21 Jul 2026 10:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>2026 ECARA Award for My PhD Research in Vehicle Aerodynamics</title>
+  <dc:creator>José Manuel Camacho Sánchez</dc:creator>
+  <link>https://jmcamachosanchez.github.io/posts/ecara-award-2026/</link>
+  <description><![CDATA[
+
+
+
+
+<p>I’m delighted to share that I received the <strong>2026 ECARA Award</strong> from the European Car Aerodynamics Research Association for my PhD thesis, <em>Experimental Investigation of Drag-Reducing Devices for Bluff Bodies: From Wind Tunnel to On-Track Testing</em>. I’m especially proud to be the first Spanish recipient of the award.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jmcamachosanchez.github.io/posts/ecara-award-2026/award-ceremony.jpg" class="img-fluid figure-img" style="width:70.0%" alt="José Manuel Camacho Sánchez holding the ECARA Award certificate alongside two colleagues."></p>
+<figcaption>At the award presentation during the 31st ECARA Main Meeting.</figcaption>
+</figure>
+</div>
+<p>I received the award and presented our research at the 31st ECARA Main Meeting, hosted by <a href="https://www.linkedin.com/company/stellantis/">Stellantis</a> in Orbassano, near Turin, Italy, on 25 and 26 November 2026. It was a pleasure to share our results and exchange ideas with researchers and engineers working in vehicle aerodynamics.</p>
+<section id="from-the-wind-tunnel-to-the-track" class="level2">
+<h2 class="anchored" data-anchor-id="from-the-wind-tunnel-to-the-track">From the wind tunnel to the track</h2>
+<p>My doctoral research explored ways to reduce aerodynamic drag on heavy vehicles. We used controlled wind tunnel experiments to study how drag reduction devices affect the flow behind bluff bodies, and took the research onto the track with tests at full vehicle scale. Bringing those two approaches together helped connect fundamental experiments with the conditions that matter in industry.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jmcamachosanchez.github.io/posts/ecara-award-2026/award-certificate.jpg" class="img-fluid figure-img" alt="The November 2026 ECARA Award certificate next to the Stellantis meeting badge."></p>
+<figcaption>The ECARA Award certificate and meeting badge.</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jmcamachosanchez.github.io/posts/ecara-award-2026/wind-tunnel.jpg" class="img-fluid figure-img" alt="Wind tunnel fan with a green hub and yellow blades viewed from inside the duct."></p>
+<figcaption>A view inside a wind tunnel.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="acknowledgements" class="level2">
+<h2 class="anchored" data-anchor-id="acknowledgements">Acknowledgements</h2>
+<p>Thank you to <a href="https://www.linkedin.com/in/felix-wittmeier/">Felix Wittmeier</a>, ECARA Chairman at FKFS, Thomas Roper, ECARA Vice Chairman at Toyota Racing, and the entire ECARA community for this recognition.</p>
+<p>I’m particularly grateful to my PhD supervisors, <a href="https://www.linkedin.com/in/jos%C3%A9-ignacio-jim%C3%A9nez-gonz%C3%A1lez-4560294a/">José Ignacio Jiménez González</a> at the Universidad de Jaén and <a href="https://www.linkedin.com/in/manuel-lorite-d%C3%ADez-62a855329/">Manuel Lorite Díez</a> at the Universidad de Granada, and to all the colleagues who contributed to the work.</p>
+<p><a href="https://www.jaenhoy.es/jaen/jose-manuel-camacho-premio-internacional-aerodinamica-universidad-jaen-ecara-award-italia_0_2008598535.html">Read the coverage in Jaén Hoy</a>.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>awards</category>
+  <category>vehicle aerodynamics</category>
+  <category>drag reduction</category>
+  <guid>https://jmcamachosanchez.github.io/posts/ecara-award-2026/</guid>
+  <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://jmcamachosanchez.github.io/posts/ecara-award-2026/award-ceremony.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>Opening a Research Notes Section</title>
   <dc:creator>José Manuel Camacho Sánchez</dc:creator>
